@@ -30,7 +30,7 @@ Run everything through `uv run` (e.g. `uv run python solve.py 1`), or activate t
 Add new packages with `uv add [package]`.
 
 ## How to use
-Initialize a day by running `python build.py [day] [optional: year, default=2020]`.
+Initialize a day by running `python build.py [day] [optional: year, default=2026]`.
 
 A typical solution is a file containing the funcitons `part_1` and `part_2`, returning
 respectively the solution to the given day.
@@ -38,7 +38,7 @@ respectively the solution to the given day.
 Add testcases into the `examples.json` files, and test them with `pytest`.
 
 Once the testcases run without problem,
-submit with `python solve.py [day] [optional: year, default=2020]`
+submit with `python solve.py [day] [optional: year, default=2026]`
 
 # Links
 [🎄 Advent of Code **2020**](https://adventofcode.com/2020)
