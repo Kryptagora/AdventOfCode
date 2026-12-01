@@ -2,3 +2,4 @@
 __pycache__
 .pytest_cache
 2020/rename.py
+.venv

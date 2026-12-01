@@ -1,0 +1,14 @@
+[project]
+name = "adventofcode"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "advent-of-code-data>=2.2.1",
+    "bidict>=0.24.1",
+    "fire>=0.7.1",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+    "sympy>=1.14.0",
+    "tqdm>=4.70.1",
+]

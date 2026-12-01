@@ -22,6 +22,13 @@ Every year has a subfolder, where the the solution is located.
 .. .. ..................O000O........................ ...... ...
 </pre>
 
+## Setup
+Dependencies are managed with [uv](https://docs.astral.sh/uv/). Run `uv sync` once after cloning to create the `.venv`.
+
+Run everything through `uv run` (e.g. `uv run python solve.py 1`), or activate the env with `source .venv/bin/activate`.
+
+Add new packages with `uv add [package]`.
+
 ## How to use
 Initialize a day by running `python build.py [day] [optional: year, default=2020]`.
 
